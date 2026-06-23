@@ -11,6 +11,8 @@ A two-stage Devin solution for keeping breaking changes backward-compatible.
 Devin authors every comment and commit through its own GitHub identity, so the
 service holds no GitHub token.
 
+![Backward compatibility sequence diagram](Cognition%20Take%20Home%201.png)
+
 ## Setup
 
 ### Prerequisites
